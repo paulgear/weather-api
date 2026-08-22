@@ -22,7 +22,7 @@ done
 uwsgi_python3 \
    --callable app \
    --disable-logging \
-   --http-socket 0.0.0.0:8000 \
+   --http-socket :8000 \
    --log-4xx \
    --log-5xx \
    --log-zero \
